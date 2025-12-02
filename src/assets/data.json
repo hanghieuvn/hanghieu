@@ -1,0 +1,32 @@
+{
+  "products": [
+    {"id": 1, "name": "Áo thun Nam Oversize", "category": "ao", "price": 150000, "description": "Áo thun cotton 100% mềm mại, dáng oversize trendy 2025", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv33"},
+    {"id": 2, "name": "Áo sơ mi Nam Slim Fit", "category": "ao", "price": 280000, "description": "Áo sơ mi nam vải cotton cao cấp, form slim fit", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv34"},
+    {"id": 3, "name": "Áo thun Nữ Crop Top", "category": "ao", "price": 140000, "description": "Áo thun nữ crop top dáng ôm trẻ trung", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv35"},
+    {"id": 4, "name": "Áo Polo Nam", "category": "ao", "price": 220000, "description": "Áo Polo nam thương hiệu, chất lượng cao", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv36"},
+    {"id": 5, "name": "Áo Hoodie Nam", "category": "ao", "price": 350000, "description": "Áo Hoodie nam vải nỉ dày, ấm áp", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv37"},
+    {"id": 6, "name": "Áo Tank Top Nữ", "category": "ao", "price": 95000, "description": "Áo Tank top nữ mỏng mát, phù hợp mùa hè", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv38"},
+    {"id": 7, "name": "Quần Jean Nam Ripped", "category": "quan", "price": 280000, "description": "Quần Jean nam kiểu ripped, cá tính", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv39"},
+    {"id": 8, "name": "Quần Jean Nữ Skinny", "category": "quan", "price": 310000, "description": "Quần Jean nữ skinny fit, dáng chuẩn", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv40"},
+    {"id": 9, "name": "Quần Kaki Nam", "category": "quan", "price": 250000, "description": "Quần Kaki nam chất liệu cao cấp, lịch sự", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv41"},
+    {"id": 10, "name": "Quần Shorts Nam", "category": "quan", "price": 150000, "description": "Quần shorts nam thể thao, thoáng mát", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv42"},
+    {"id": 11, "name": "Quần Legging Nữ", "category": "quan", "price": 180000, "description": "Quần legging nữ co giãn, thoải mái", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv43"},
+    {"id": 12, "name": "Quần Jogging Nam", "category": "quan", "price": 220000, "description": "Quần jogging nam vải nỉ, thời trang", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv44"},
+    {"id": 13, "name": "Giày Sneaker Nike", "category": "giay", "price": 450000, "description": "Giày sneaker Nike năng động, thoải mái", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv45"},
+    {"id": 14, "name": "Giày Adidas Classic", "category": "giay", "price": 380000, "description": "Giày Adidas kinh điển, bền bỉ", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv46"},
+    {"id": 15, "name": "Giày Vans Old Skool", "category": "giay", "price": 320000, "description": "Giày Vans Old Skool, phong cách ulzzang", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv47"},
+    {"id": 16, "name": "Giày Cao Gót Nữ", "category": "giay", "price": 500000, "description": "Giày cao gót nữ sang trọng, lịch sự", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv48"},
+    {"id": 17, "name": "Giày Oxford Nam", "category": "giay", "price": 420000, "description": "Giày Oxford nam chính thức, chuyên nghiệp", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv49"},
+    {"id": 18, "name": "Giày Lười Nam", "category": "giay", "price": 280000, "description": "Giày lười nam tiện dụng, thoải mái", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv50"},
+    {"id": 19, "name": "Giày Boots Nữ", "category": "giay", "price": 550000, "description": "Giày boots nữ thời trang, cá tính", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv51"},
+    {"id": 20, "name": "Giày Thể Thao Nữ", "category": "giay", "price": 350000, "description": "Giày thể thao nữ nhẹ, thoải mái chạy bộ", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv52"},
+    {"id": 21, "name": "Dép Flip Flop Nam", "category": "dep", "price": 85000, "description": "Dép flip flop nam chất liệu PVC, nhẹ nhàng", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv53"},
+    {"id": 22, "name": "Dép Quai Ngang Nữ", "category": "dep", "price": 120000, "description": "Dép quai ngang nữ thoải mái, đơn giản", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv54"},
+    {"id": 23, "name": "Dép Sandal Nam", "category": "dep", "price": 150000, "description": "Dép sandal nam kiểu dáng, thoáng mát", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv55"},
+    {"id": 24, "name": "Dép Sandal Nữ", "category": "dep", "price": 180000, "description": "Dép sandal nữ thời trang, thoáng mát", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv56"},
+    {"id": 25, "name": "Dép Nylon Nữ", "category": "dep", "price": 200000, "description": "Dép nylon nữ cao cấp, bền bỉ", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv57"},
+    {"id": 26, "name": "Dép Lười Nam", "category": "dep", "price": 140000, "description": "Dép lười nam chất liệu nhựa dẻo", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv58"},
+    {"id": 27, "name": "Dép Đi Nhà Nữ", "category": "dep", "price": 95000, "description": "Dép đi nhà nữ mềm, ấm áp", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv59"},
+    {"id": 28, "name": "Dép Đi Nhà Nam", "category": "dep", "price": 85000, "description": "Dép đi nhà nam tiện dụng, dễ chịu", "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx5lw5z8m5kv60"}
+  ]
+}
